@@ -1,0 +1,8 @@
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\bin\Debug\Proyecto Grupal 1.exe.config
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\bin\Debug\Proyecto Grupal 1.exe
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\bin\Debug\Proyecto Grupal 1.pdb
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\obj\Debug\Proyecto Grupal 1.csproj.AssemblyReference.cache
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\obj\Debug\Proyecto Grupal 1.csproj.CoreCompileInputs.cache
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\obj\Debug\Proyecto Grupal 1.exe
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\obj\Debug\Proyecto Grupal 1.pdb
+C:\Users\fran\Desktop\FA_Examen Diagnostica\Proyecto Grupal 1\Proyecto Grupal 1\obj\Debug\Proyecto Grupal 1.exe.config
